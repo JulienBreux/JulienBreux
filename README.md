@@ -1,7 +1,7 @@
 <h1 align=center>Hey 👋 I'm Julien 🧑‍🚀</h1>
 
 <p align=center>
-  <a href=https://twitter.com/JulienBreux>Twitter</a> • 
+  <a href=https://x.com/JulienBreux>X</a> • 
   <!-- <a href=https://dev.to/JulienBreux>Blog</a> • -->
   <a href=https://www.linkedin.com/in/JulienBreux>Linkedin</a>
 </p>
