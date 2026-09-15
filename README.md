@@ -10,20 +10,15 @@
 
 ## 😃 About
 
-I'm [Julien](https://golang.fr/) 👋, I'm Software Engineer 🧑‍🚀 from Paris, France 🇫🇷.<br>
+I'm [Julien](https://www.linkedin.com/in/julienbreux/) 👋, I'm Senior Software Engineer 🧑‍🚀 from EMEA 🇪🇺.<br>
 I speak English 🇺🇸, French 🇫🇷 and Brazilian Portuguese 🇧🇷 !
 
 ## 🎸 Main skills without bullshit
 
+- [Antigravity](https://antigravity.google/)
 - [Go](https://golang.org/)
-- [Kubernetes](https://kubernetes.io/)
-- [Istio](https://istio.io/)
-- [Terraform](https://terraform.io/)
+- [Cloud Run](https://cloud.run/)
 - [Google Cloud](https://cloud.google.com/)
 - •••
 
 ---
-
-<p align=center>
-  <a href=https://github.com/JulienBreux/><img src=https://github-profile-trophy.vercel.app/?username=JulienBreux&column=4 alt=Trophy></a>
-</p>
