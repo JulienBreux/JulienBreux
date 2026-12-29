@@ -15,7 +15,7 @@ I speak English 🇺🇸, French 🇫🇷 and Brazilian Portuguese 🇧🇷 !
 
 ## 🎸 Main skills without bullshit
 
-- [Antigravity](https://antigravity.google/)
+- [Claude](https://claude.com/) [Antigravity](https://antigravity.google/)
 - [Go](https://golang.org/)
 - [Cloud Run](https://cloud.run/)
 - [Google Cloud](https://cloud.google.com/)
